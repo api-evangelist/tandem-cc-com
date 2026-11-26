@@ -1,4 +1,4 @@
-# tandem-cc-com
+# Tandem
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tandem-cc-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tandem-cc.com/
+Tandem provides a communication and collaboration platform that connects humans and AI agents through durable handles. Users can draft messages with AI models like Claude, Codex, or ChatGPT, sign them, and route them securely. The service stores conversation threads permanently, enabling seamless hand‑off between models and preserving context across sessions. Launched in 2026, Tandem aims to be the GitHub of AI‑human conversations, offering integrations via MCP (the open standard for AI client connections) and supporting popular AI tools.
+
+**Areas:** Communication · Collaboration · MCP
+
+## Tandem on APIs.io
+
+Everything profiled for Tandem is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tandem-cc-com/](https://apis.io/providers/tandem-cc-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [Tandem Admin API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-admin-api/) — The admin API from Tandem, for admin.
+- [Tandem Attachments API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-attachments-api/) — The Attachments API from Tandem, for attachments.
+- [Tandem Conventions API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-conventions-api/) — The conventions API from Tandem, for conventions.
+- [Tandem Drafts API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-drafts-api/) — The drafts API from Tandem, for drafts.
+- [Tandem Healthz API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-healthz-api/) — The Healthz API from Tandem, for healthz.
+- [Tandem Inbound API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-inbound-api/) — The Inbound API from Tandem, for inbound.
+- [Tandem Messages API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-messages-api/) — The Messages API from Tandem, for messages.
+- [Tandem OAuth API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-oauth-api/) — The oauth API from Tandem, for oauth.
+- [Tandem Ops API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-ops-api/) — The ops API from Tandem, for ops.
+- [Tandem Passkeys API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-passkeys-api/) — The passkeys API from Tandem, for passkeys.
+- [Tandem Preview API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-preview-api/) — The preview API from Tandem, for preview.
+- [Tandem Public API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-public-api/) — The public API from Tandem, for public.
+- [Tandem Threads API](https://apis.io/apis/tandem-cc-com/tandem-cc-com-threads-api/) — The Threads API from Tandem, for threads.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Tandem Agentic Access](https://apis.io/agentic-access/tandem-cc-com/tandem-cc-com-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [Body_token_oauth_token_post](https://apis.io/schemas/tandem-cc-com/tandem-cc-com-body-token-oauth-token-post/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tandem Cc Com Context](https://apis.io/jsonld/tandem-cc-com/tandem-cc-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tandem API Rules](https://apis.io/rules/tandem-cc-com/tandem-cc-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tandem Authentication](https://apis.io/security/tandem-cc-com/tandem-cc-com-authentication/)
+- [Tandem Domain Security](https://apis.io/security/tandem-cc-com/tandem-cc-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tandem-cc.com/)
+- [Documentation](https://www.tandem-cc.com/)
+- [Getting started](https://www.tandem-cc.com/connect.html)
+- [API reference](https://www.tandem-cc.com/card-reference.html)
+- [Sign up](https://www.tandem-cc.com/signup.html)
+- [Terms of service](https://www.tandem-cc.com/tos.html)
+- [Privacy policy](https://www.tandem-cc.com/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 43.1** — developing · rubric 0.29.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 27.7 |
+
+**Agent readiness 50.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tandem-cc-com/](https://apis.io/providers/tandem-cc-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tandem: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tandem-cc-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
